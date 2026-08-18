@@ -1,0 +1,102 @@
+[
+  {
+    "name": "The Golden G.O.A.T.",
+    "description": "A hyper-realistic golden goat resting its hoof on a glowing mystical football. A symbol of absolute greatness and eternal legacy.",
+    "image": "the_golden_goat.jpg",
+    "attributes": [
+      { "trait_type": "Material", "value": "Pure Gold" },
+      { "trait_type": "Aura", "value": "Mystic Gold" },
+      { "trait_type": "Rarity", "value": "Legendary" }
+    ]
+  },
+  {
+    "name": "The Magic Left Foot",
+    "description": "A levitating sculpture of a left football boot carved from diamond and gold, emitting a magical blue and white aura.",
+    "image": "the_magic_left_foot.jpg",
+    "attributes": [
+      { "trait_type": "Material", "value": "Crystal & Gold" },
+      { "trait_type": "Aura", "value": "Albiceleste Magic" },
+      { "trait_type": "Rarity", "value": "Mythic" }
+    ]
+  },
+  {
+    "name": "Cyberpunk Striker #10",
+    "description": "A futuristic cyborg player wearing the legendary number 10, standing in a neon-lit cyberpunk city.",
+    "image": "cyberpunk_striker_10.jpg",
+    "attributes": [
+      { "trait_type": "Theme", "value": "Cyberpunk" },
+      { "trait_type": "Number", "value": "10" },
+      { "trait_type": "Rarity", "value": "Epic" }
+    ]
+  },
+  {
+    "name": "The Sun of Rosario",
+    "description": "An ancient glowing gold coin featuring a majestic sun, representing the birthplace of a legend.",
+    "image": "the_sun_of_rosario.jpg",
+    "attributes": [
+      { "trait_type": "Material", "value": "Ancient Gold" },
+      { "trait_type": "Origin", "value": "Rosario" },
+      { "trait_type": "Rarity", "value": "Rare" }
+    ]
+  },
+  {
+    "name": "The World Champion's Crown",
+    "description": "A massive solid gold king's crown encrusted with blue and white diamonds, resting on a vintage football.",
+    "image": "the_world_champions_crown.jpg",
+    "attributes": [
+      { "trait_type": "Item", "value": "Crown" },
+      { "trait_type": "Achievement", "value": "World Champion" },
+      { "trait_type": "Rarity", "value": "Mythic" }
+    ]
+  },
+  {
+    "name": "Pink Flamingo #10",
+    "description": "A stylized Miami-vice pink flamingo wearing a heavy gold medallion with the number 10.",
+    "image": "pink_flamingo_10.jpg",
+    "attributes": [
+      { "trait_type": "Vibe", "value": "Miami Vice" },
+      { "trait_type": "Animal", "value": "Flamingo" },
+      { "trait_type": "Rarity", "value": "Epic" }
+    ]
+  },
+  {
+    "name": "El Mate Sagrado",
+    "description": "A levitating traditional mate gourd made of silver and gold, glowing with celestial energy.",
+    "image": "el_mate_sagrado.jpg",
+    "attributes": [
+      { "trait_type": "Item", "value": "Mate" },
+      { "trait_type": "Material", "value": "Celestial Silver" },
+      { "trait_type": "Rarity", "value": "Rare" }
+    ]
+  },
+  {
+    "name": "The Celestial Ball",
+    "description": "A football formed entirely out of cosmic nebulae and sparkling stardust in deep space.",
+    "image": "the_celestial_ball.jpg",
+    "attributes": [
+      { "trait_type": "Theme", "value": "Cosmic" },
+      { "trait_type": "Element", "value": "Stardust" },
+      { "trait_type": "Rarity", "value": "Legendary" }
+    ]
+  },
+  {
+    "name": "The Alchemist's Jersey",
+    "description": "A mythical jersey woven from gold threads and bright light, featuring the glowing number 10.",
+    "image": "the_alchemists_jersey.jpg",
+    "attributes": [
+      { "trait_type": "Item", "value": "Jersey" },
+      { "trait_type": "Number", "value": "10" },
+      { "trait_type": "Rarity", "value": "Legendary" }
+    ]
+  },
+  {
+    "name": "The Endless Dribble",
+    "description": "An abstract art piece showing a dynamic trail of gold energy zigzagging through shadowy defenders.",
+    "image": "the_endless_dribble.jpg",
+    "attributes": [
+      { "trait_type": "Style", "value": "Abstract" },
+      { "trait_type": "Skill", "value": "Dribbling" },
+      { "trait_type": "Rarity", "value": "Epic" }
+    ]
+  }
+]

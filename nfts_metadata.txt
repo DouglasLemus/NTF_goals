@@ -1,0 +1,66 @@
+COLECCION DE NFTs: CyberGoatz (Temática GOAT/Messi)
+
+Instrucciones generales:
+- Supply (Cantidad): 1 para todos, para que sean obras de arte exclusivas (1/1).
+
+---
+
+1. Archivo: the_golden_goat.jpg
+- Item Name: The Golden G.O.A.T.
+- Supply: 1
+- Description: "La representación definitiva del más grande de todos los tiempos. Brillando en oro cibernético, una leyenda que trascendió el deporte para convertirse en un mito del metaverso."
+- Traits: Type: Legend, Element: Gold, Status: Champion
+
+2. Archivo: the_world_champions_crown.jpg
+- Item Name: The World Champion's Crown
+- Supply: 1
+- Description: "El trofeo más codiciado, reimaginado para el futuro digital. La corona que consagra al 10 como el rey indiscutible de este mundo y del plano digital."
+- Traits: Item: Crown, Rarity: Epic, Event: World Cup
+
+3. Archivo: the_magic_left_foot.jpg
+- Item Name: The Magic Left Foot
+- Supply: 1
+- Description: "De donde nace la magia. Un tributo cibernético a la zurda más letal y creativa de la historia. Arte puro en movimiento."
+- Traits: Body Part: Left Foot, Skill: Magic, Power: 99
+
+4. Archivo: the_sun_of_rosario.jpg
+- Item Name: The Sun of Rosario
+- Supply: 1
+- Description: "Donde todo comenzó. Un homenaje a las raíces de la leyenda, iluminando el camino desde su ciudad natal hasta la cima del universo digital."
+- Traits: Origin: Rosario, Element: Sun, Era: The Beginning
+
+5. Archivo: el_mate_sagrado.jpg
+- Item Name: El Mate Sagrado
+- Supply: 1
+- Description: "El elixir de los campeones. Un ritual indispensable para el G.O.A.T., ahora inmortalizado en la blockchain con un toque futurista."
+- Traits: Item: Mate, Attribute: Energy, Culture: South American
+
+6. Archivo: pink_flamingo_10.jpg
+- Item Name: Pink Flamingo #10
+- Supply: 1
+- Description: "Vibras de Miami y luces de neón rosa. El nuevo capítulo de la leyenda bajo el sol de la Florida, llevando su talento a nuevas costas."
+- Traits: Location: Miami, Color: Neon Pink, Vibe: Tropical
+
+7. Archivo: the_endless_dribble.jpg
+- Item Name: The Endless Dribble
+- Supply: 1
+- Description: "Una secuencia infinita dejando rivales atrás. La representación visual de un regate que parece detener el tiempo en la cancha."
+- Traits: Action: Dribbling, Attribute: Speed, Effect: Time-stop
+
+8. Archivo: the_celestial_ball.jpg
+- Item Name: The Celestial Ball
+- Supply: 1
+- Description: "El instrumento del maestro. Una esfera de pura energía digital lista para ser dirigida por el mejor jugador del metaverso."
+- Traits: Item: Ball, Element: Cosmic, Status: Active
+
+9. Archivo: the_alchemists_jersey.jpg
+- Item Name: The Alchemist's Jersey
+- Supply: 1
+- Description: "La armadura del creador de juego. El sagrado número 10 forjado con hilos digitales, transformando cada jugada en oro puro."
+- Traits: Item: Jersey, Number: 10, Class: Alchemist
+
+10. Archivo: fictional_introspective_goat.jpg
+- Item Name: The True G.O.A.T.
+- Supply: 1
+- Description: "Un retrato antropomórfico profundo y surrealista. Esta cabra legendaria, con la clásica camiseta número 10, toma mate bajo el sol de Argentina. Arte puro y 100% original."
+- Traits: Art Style: Surreal Traditional, Character: Goat, Element: Earth/Sun

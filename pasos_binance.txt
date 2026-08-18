@@ -1,0 +1,19 @@
+Pasos para subir tu coleccion a Binance NFT:
+
+1. Prepara tu cuenta: Necesitas tener una cuenta en Binance con la verificacion de identidad (KYC) completada y algo de BNB en tu billetera spot para pagar las pequenas comisiones de la red (gas fees).
+
+2. Crea la Coleccion:
+   - Ve a la seccion Binance NFT desde la app o web.
+   - Ve a tu Perfil (User Center) y busca el boton "Create" (Crear) o "Mint".
+   - Lo primero que te pedira es Crear una Coleccion (Create a Collection). 
+   - Rellena los datos: Nombre (The Crypto G.O.A.T.), descripcion, y elige la red BNB Smart Chain (BSC), ya que las comisiones son mucho mas baratas que en Ethereum.
+
+3. Minta los NFTs (Acunacion):
+   - Una vez creada tu coleccion, ve de nuevo a Create y selecciona crear un nuevo NFT.
+   - Sube la primera imagen desde tu carpeta.
+   - Abre el archivo metadata.json que te genere y copia exactamente el Nombre y la Descripcion para ese NFT.
+   - En la seccion de Propiedades (Properties/Traits), anade los atributos que estan en el JSON (por ejemplo, Material: Pure Gold, Rarity: Legendary). Esto es muy importante porque le da valor a tu coleccion para los coleccionistas.
+
+4. Lista para la Venta:
+   - Una vez acunados los 10 NFTs, ve a tu inventario y haz clic en List NFT.
+   - Para llegar a tu meta de $200, te sugiero poner cada NFT a un precio fijo de entre $25 y $50 equivalentes en BNB, o poner los mas raros (como el de la corona y el de la cabra dorada) en modo Subasta (Auction).
